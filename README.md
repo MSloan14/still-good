@@ -286,4 +286,4 @@ that announced itself.
 *Written with AI assistance and verified on the machine described. Why that is,
 disclosed: https://github.com/MSloan14/manifesto*
 
-*Prose here is CC BY 4.0. The code it describes is licensed per repo.*
+*CC BY 4.0*
